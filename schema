@@ -1,1 +1,55 @@
-
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "_id",
+    "Ciudad",
+    "Educación",
+    "Estatura",
+    "Genero",
+    "ID",
+    "NSE",
+    "Salario"
+  ],
+  "properties": {
+    "_id": {
+      "$ref": "#/$defs/ObjectId"
+    },
+    "Ciudad": {
+      "type": "string"
+    },
+    "Educación": {
+      "type": "string"
+    },
+    "Estatura": {
+      "type": "integer"
+    },
+    "Genero": {
+      "type": "string"
+    },
+    "ID": {
+      "type": "integer"
+    },
+    "NSE": {
+      "type": "string"
+    },
+    "Salario": {
+      "type": "integer"
+    }
+  },
+  "$defs": {
+    "ObjectId": {
+      "type": "object",
+      "properties": {
+        "$oid": {
+          "type": "string",
+          "pattern": "^[0-9a-fA-F]{24}$"
+        }
+      },
+      "required": [
+        "$oid"
+      ],
+      "additionalProperties": false
+    }
+  }
+}
